@@ -2,16 +2,11 @@
 import json
 
 
-def todo(name):
-    raise NotImplementedError(f"Complete {name} in lab.py · 请在 lab.py 补全 {name}")
-
-
 def lab04(rng):
     """Calibrate an affine decoder on three points and test across a ReLU."""
     def final(x, y):
         return x-y-2*max(x-1, 0)
-    # TODO a · See README.md for the exercise.
-    a = todo("a")
+    a = final(2, 0)-final(1, 0)
     b = final(1, 1)-final(1, 0)
     c = final(1, 0)-a
     test = [dict(raw=x-y, fitted=a*x+b*y+c, final=final(x, y))
